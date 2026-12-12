@@ -1,0 +1,20 @@
+{
+  "name": "krillion-board",
+  "version": "1.0.0",
+  "description": "Discord bot that tracks your group's daily Krillion results: depth, streaks, rarest answers, weekly and all-time standings.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "deploy": "node src/deploy-commands.js",
+    "start": "node src/deploy-commands.js && node src/index.js",
+    "bot": "node src/index.js",
+    "test": "node src/stats.test.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.0",
+    "dotenv": "^16.4.5"
+  }
+}
